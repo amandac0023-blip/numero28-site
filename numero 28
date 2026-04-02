@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numero 28 | Pizzeria & Vineria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .bg-italian-green { background-color: #1b4332; }
+        .text-italian-red { color: #a4161a; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-italian-red">N°28</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-italian-red transition">Home</a>
+                <a href="#menu" class="hover:text-italian-red transition">Menu</a>
+                <a href="#order" class="hover:text-italian-red transition">Order Online</a>
+                <a href="#contact" class="hover:text-italian-red transition">Contact</a>
+            </div>
+            <button class="bg-italian-green text-white px-6 py-2 rounded-full hover:bg-opacity-90 transition">
+                Book a Table
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="relative h-[80vh] flex items-center justify-center text-center text-white">
+        <div class="absolute inset-0 bg-black/50 z-10"></div>
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=2000" class="absolute inset-0 w-full h-full object-cover" alt="Wood fired pizza">
+        <div class="relative z-20 px-4">
+            <h1 class="text-5xl md:text-7xl mb-4">Authentic Italian Soul</h1>
+            <p class="text-xl md:text-2xl font-light mb-8 italic">Pizzeria & Vineria | Hand-crafted in our wood-fired oven</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#menu" class="bg-white text-stone-900 px-8 py-3 rounded-md font-bold hover:bg-stone-200 transition">View Menu</a>
+                <a href="#order" class="bg-italian-red text-white px-8 py-3 rounded-md font-bold hover:bg-opacity-90 transition">Order Online Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="max-w-6xl mx-auto px-4 py-20">
+
+<h2 class="text-4xl text-center text-italian-red mb-12">Full Menu</h2>
+
+<div class="grid md:grid-cols-2 gap-10">
+
+<!-- ITEM -->
+<div class="bg-white p-6 rounded shadow flex justify-between items-center">
+<div>
+<h3 class="font-bold">Margherita Pizza</h3>
+<p class="text-sm text-gray-500">Tomato, mozzarella, basil</p>
+</div>
+<button onclick="addToCart('Margherita Pizza',13)" class="bg-italian-red text-white px-4 py-2 rounded">$13</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between items-center">
+<div>
+<h3 class="font-bold">Diavola Pizza</h3>
+<p class="text-sm text-gray-500">Spicy salami</p>
+</div>
+<button onclick="addToCart('Diavola Pizza',15)" class="bg-italian-red text-white px-4 py-2 rounded">$15</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between items-center">
+<div>
+<h3 class="font-bold">Cacio e Pepe</h3>
+<p class="text-sm text-gray-500">Pecorino cheese, black pepper</p>
+</div>
+<button onclick="addToCart('Cacio e Pepe',20)" class="bg-italian-red text-white px-4 py-2 rounded">$20</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between items-center">
+<div>
+<h3 class="font-bold">Lasagna Bolognese</h3>
+<p class="text-sm text-gray-500">Classic meat lasagna</p>
+</div>
+<button onclick="addToCart('Lasagna',20)" class="bg-italian-red text-white px-4 py-2 rounded">$20</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between items-center">
+<div>
+<h3 class="font-bold">Caesar Salad</h3>
+<p class="text-sm text-gray-500">Romaine, parmesan, croutons</p>
+</div>
+<button onclick="addToCart('Caesar Salad',12)" class="bg-italian-red text-white px-4 py-2 rounded">$12</button>
+</div>
+
+<div class="bg-white p-6 rounded shadow flex justify-between items-center">
+<div>
+<h3 class="font-bold">Arancina</h3>
+<p class="text-sm text-gray-500">Fried risotto ball</p>
+</div>
+<button onclick="addToCart('Arancina',12)" class="bg-italian-red text-white px-4 py-2 rounded">$12</button>
+</div>
+
+</div>
+</section>
+
+    <section id="order" class="bg-italian-green py-20 text-white text-center">
+        <h2 class="text-4xl mb-6">Hungry? Order Now</h2>
+        <p class="mb-8 opacity-90">Get your favorites delivered or ready for pickup.</p>
+        <button class="bg-white text-italian-green px-10 py-4 rounded-full font-bold text-lg hover:bg-stone-100 transition">
+            Start Your Order
+        </button>
+    </section>
+
+    <section id="contact" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl mb-6">Find Us</h2>
+                <p class="mb-4"><strong>Address:</strong> 1006 Main St, Bastrop, TX 78602</p>
+                <p class="mb-4"><strong>Phone:</strong> (512) 549-3050</p>
+                <p class="mb-4"><strong>Hours:</strong><br>Mon: CLOSED</p>
+               <p class="mb-4"><strong>Hours:</strong><br>Tues - Thurs: 4:30OPM-9:30PM</p>
+               <p class="mb-4"><strong>Hours:</strong><br>Fri: 4:30OPM-10PM</p>
+               <p class="mb-4"><strong>Hours:</strong><br>Sat: 11AM-10PM</p>
+               <p class="mb-4"><strong>Hours:</strong><br>Sun: 11AM-9PM</p>
+
+
+                <div class="w-full h-64 bg-stone-200 rounded-lg flex items-center justify-center">
+                    <span class="text-stone-500 italic">[Google Map Embed Here]</span>
+                </div>
+            </div>
+            <form class="space-y-4">
+                <h2 class="text-3xl mb-6">Message Us</h2>
+                <input type="text" placeholder="Your Name" class="w-full p-3 border border-stone-300 rounded">
+                <input type="email" placeholder="Your Email" class="w-full p-3 border border-stone-300 rounded">
+                <textarea placeholder="Message" rows="4" class="w-full p-3 border border-stone-300 rounded"></textarea>
+                <button class="bg-italian-red text-white px-8 py-3 rounded w-full font-bold">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 py-8 text-center text-sm">
+        &copy; 2026 Numero 28 Pizzeria & Vineria. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
